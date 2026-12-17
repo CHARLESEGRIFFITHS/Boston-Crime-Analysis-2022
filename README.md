@@ -51,4 +51,5 @@ sqlite> .read analysis.sql
 ## Skills
 
 SQL (SQLite) · `SELECT` · `WHERE` · `GROUP BY` · `HAVING` · `ORDER BY` · `COUNT` · `CASE WHEN` · `CTE` 
+
 Tableau · `Filter` · `Calculated Field` · `Aliases` · `Group` 
