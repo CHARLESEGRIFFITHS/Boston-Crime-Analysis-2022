@@ -1,4 +1,4 @@
-# Boston Crime Incidents 2022 — SQL Analysis
+# Boston Crime Incidents 2022 — SQL Analysis and Tableau Dashboard
 
 A SQL analysis of Boston Police Department crime incident reports for 2022: what kinds of incidents were reported, where, and when.
 
@@ -50,3 +50,4 @@ sqlite> .read analysis.sql
 ## Skills
 
 SQL (SQLite) · `SELECT` · `WHERE` · `GROUP BY` · `HAVING` · `ORDER BY` · `COUNT` · `CASE WHEN` · `CTE` 
+Tableau · `Filter` · `Calculated Field` · `Aliases` · `Group` 
