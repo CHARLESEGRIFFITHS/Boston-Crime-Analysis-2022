@@ -45,7 +45,8 @@ sqlite> .read analysis.sql
 
 - `analysis.sql` — the queries, each written under the question it answers
 - `data/boston-crime-incidents-2022.csv` — the full dataset (73,852 rows)
--  `Boston Crime 2022.twbx` — Tableau Dashboard 
+-  `Boston Crime 2022.twbx` — Tableau Dashboard
+-  `Boston-Crime-Dashboard.png` — Tableau Dashboard Preview
 
 ## Skills
 
